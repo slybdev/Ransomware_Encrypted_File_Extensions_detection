@@ -1,1 +1,2 @@
-# Ransomware_Encrypted_File_Extensions_detection
+
+Detects common ransomware encrypted file extensions
