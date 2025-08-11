@@ -1,0 +1,1 @@
+# Ransomware_Encrypted_File_Extensions_detection
